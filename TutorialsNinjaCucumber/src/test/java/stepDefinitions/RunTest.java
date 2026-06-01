@@ -16,6 +16,6 @@ plugin = {
 }
 )
 
-public class TestRunner {
+public class RunTest {
 
 }
